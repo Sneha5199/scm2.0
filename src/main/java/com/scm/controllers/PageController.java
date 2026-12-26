@@ -17,4 +17,17 @@ public class PageController {
             model.addAttribute("githubRepo","https://github.com/Sneha5199");
             return "home";
         }
+        //about route
+        @RequestMapping("/about")
+        public String aboutPage(){
+            System.out.println("About Page Loading...");
+            return "about";
+        }
+        //services
+        @RequestMapping("/services")
+        public String servicesPage(){
+             System.out.println("Service Page Loading...");
+            return "services";
+        }
+
 }
