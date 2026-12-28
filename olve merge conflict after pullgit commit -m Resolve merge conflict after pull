@@ -1,0 +1,51 @@
+[1mdiff --git a/src/main/resources/templates/home.html b/src/main/resources/templates/home.html[m
+[1mindex 1b293bb..38abc0c 100644[m
+[1m--- a/src/main/resources/templates/home.html[m
+[1m+++ b/src/main/resources/templates/home.html[m
+[36m@@ -4,9 +4,10 @@[m
+     <meta charset="UTF-8">[m
+     <meta name="viewport" content="width=<device-width>, initial-scale=1.0">[m
+     <title>Document</title>[m
+[31m-    <link rel="stylesheet" data-th-href="@{'/css/output.css'}" />   [m
+[32m+[m
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@5.0.0/dist/flowbite.min.css" rel="stylesheet" />[m
+[31m- [m
+[32m+[m[32m    <link rel="stylesheet" data-th-href="@{'/css/output.css'}" />[m[41m    [m
+[32m+[m
+ </head>[m
+ <body>[m
+     <div class="bg-gray-200 w-1/2 p-4 flex flex-col justify-center items-center space-y-3 mx-auto mt-4">[m
+[36m@@ -20,5 +21,21 @@[m
+         <button class="px-3 py-3 rounded bg-blue-700 text-white hover:bg-blue-600">Click Here</button>[m
+     </div>[m
+     </div>[m
+[32m+[m[32m    <!--flowbite content-->[m
+[32m+[m[41m    [m
+[32m+[m
+[32m+[m[32m<div class="bg-neutral-primary-soft block max-w-sm p-6 border border-default rounded-base shadow-xs">[m
+[32m+[m[32m    <svg class="w-7 h-7 mb-3 text-body" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 21v-9m3-4H7.5a2.5 2.5 0 1 1 0-5c1.5 0 2.875 1.25 3.875 2.5M14 21v-9m-9 0h14v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8ZM4 8h16a1 1 0 0 1 1 1v3H3V9a1 1 0 0 1 1-1Zm12.155-5c-3 0-5.5 5-5.5 5h5.5a2.5 2.5 0 0 0 0-5Z"/></svg>[m
+[32m+[m[32m    <a href="#">[m
+[32m+[m[32m        <h5 class="mb-2 text-2xl font-semibold tracking-tight text-heading">Need a help in Claim?</h5>[m
+[32m+[m[32m    </a>[m
+[32m+[m[32m    <p class="mb-3 text-body">Go to this step by step guideline process on how to certify for your weekly benefits:</p>[m
+[32m+[m[32m    <a href="#" class="inline-flex font-medium items-center text-fg-brand hover:underline">[m
+[32m+[m[32m        See our guideline[m
+[32m+[m[32m        <svg class="w-4 h-4 ms-2 rtl:rotate-[270deg]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 14v4.833A1.166 1.166 0 0 1 16.833 20H5.167A1.167 1.167 0 0 1 4 18.833V7.167A1.166 1.166 0 0 1 5.167 6h4.618m4.447-2H20v5.768m-7.889 2.121 7.778-7.778"/></svg>[m
+[32m+[m[32m    </a>[m
+[32m+[m[32m</div>[m
+[32m+[m
+[32m+[m[32m    <script src="https://cdn.jsdelivr.net/npm/flowbite@5.0.0/dist/flowbite.min.js"></script>[m
+ </body>[m
+ </html>[m
+\ No newline at end of file[m
+[1mdiff --git a/tailwind.config.js b/tailwind.config.js[m
+[1mindex 94986cb..e48bd22 100644[m
+[1m--- a/tailwind.config.js[m
+[1m+++ b/tailwind.config.js[m
+[36m@@ -5,5 +5,6 @@[m [mexport default {[m
+     extend: {},[m
+   },[m
+   plugins: [],[m
+[32m+[m[32m  darkMode:"selector",[m
+ }[m
+ [m
